@@ -8,6 +8,12 @@ Có công cụ AI không có nghĩa là cách làm việc đã thay đổi. Ch�
 
 **Sản phẩm cuối buổi:** một **Dashboard Hành Động v2** gồm hai khối chẩn đoán–can thiệp và đo lường–quyết định, kèm **memo quyết định ngắn**. Không yêu cầu lập trình, có API key hoặc làm website dashboard.
 
+### Bài làm của nhóm 2GigaWatts
+
+- [Dashboard Hành Động v2](report/dashboard-v2.md)
+- [Decision Memo](report/decision-memo.md)
+- [Danh sách thành viên & đóng góp (TEAM.md)](TEAM.md)
+
 Sau buổi này, bạn làm được bốn việc:
 
 - Phân biệt đã cấp công cụ, có lượt dùng và đã thay đổi cách làm việc.
